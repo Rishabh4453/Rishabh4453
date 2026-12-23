@@ -21,9 +21,6 @@ I started contributing in December 2026.
   <img alt="Rishabh's contribution graph" src="https://ghchart.rshah.org/2ea44f/Rishabh4453" />
 </p>
 
-<p align="center">
-  <img alt="Rishabh's activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Rishabh4453&theme=react-dark&hide_border=true&area=true" />
-</p>
 
 ## 🛠️ Tech
 Python · TypeScript · Git · GitHub
