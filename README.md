@@ -1,45 +1,25 @@
-<!-- Banner / GIF -->
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="600" alt="Coding gif">
-</p>
+# Hi 👋, I'm Rishabh Dixit
 
-<!-- Name + Animated Intro -->
-<h1 align="center">Hi 👋, I'm Rishabh Dixit</h1>
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=24&color=00C0FF&center=true&vCenter=true&width=600&lines=C+%7C+Python+Programmer;Frontend+Learner+(HTML+%26+CSS);B.Tech+CSE+Student;Aspiring+Full+Stack+Developer" />
-</p>
+Computer Science student from Mathura, India. I work on web development and DSA, and I contribute to open source by fixing real issues.
 
----
+## 🔧 What I can help with
+- Bug fixes in **Python** and **TypeScript** projects
+- Replacing deprecated APIs
+- Documentation and translation fixes
 
-### 👨‍💻 About Me  
-- 🎓 B.Tech CSE student at **GLA University**  
-- 💻 Comfortable with **C, Python, HTML, CSS**  
-- 🚀 Slowly learning new technologies step by step  
-- 📫 Reach me at **rishabhdixit1923@gmail.com**  
-- ⚡ Goal: Become a **Full Stack Developer** in future  
+## 🌱 Open source
+I started contributing in December 2026.
 
----
+👉 [See my merged pull requests](https://github.com/pulls?q=is%3Apr+author%3ARishabh4453+is%3Amerged+is%3Apublic)
 
-### 🛠️ Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,html,css,git,github" />
-</p>
+## 🛠️ Tech
+Python · TypeScript · Git · GitHub
 
----
+## 📚 Currently learning
+Data Structures & Algorithms and Web Development
 
-### 🚀 Featured Projects
- 
-- 🌐 [**HTML & CSS Mini Projects**](https://github.com/Rishabh4453/html-css-projects) – Small frontend projects  
+## 🤝 Want me to take an issue?
+Tag **@Rishabh4453** on the issue. I read it first, ask if anything is unclear, and then open a focused pull request.
 
----
-
-
-
----
-
-### 🔗 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/rishabh-dixit-681145326/"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-  <a href="mailto:rishabhdixit1923@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
-  <a href="https://github.com/Rishabh4453"><img src="https://skillicons.dev/icons?i=github" /></a>
-</p>
+📫 rishabhdixit1923@gmail.com  
+💬 Discord: `justt.rishabhh`
