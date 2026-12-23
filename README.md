@@ -12,6 +12,19 @@ I started contributing in December 2026.
 
 👉 [See my merged pull requests](https://github.com/pulls?q=is%3Apr+author%3ARishabh4453+is%3Amerged+is%3Apublic)
 
+## 📊 GitHub activity
+<p align="center">
+  <img alt="Rishabh's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Rishabh4453&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true" />
+</p>
+
+<p align="center">
+  <img alt="Rishabh's contribution graph" src="https://ghchart.rshah.org/2ea44f/Rishabh4453" />
+</p>
+
+<p align="center">
+  <img alt="Rishabh's activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Rishabh4453&theme=react-dark&hide_border=true&area=true" />
+</p>
+
 ## 🛠️ Tech
 Python · TypeScript · Git · GitHub
 
