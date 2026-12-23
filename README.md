@@ -10,7 +10,7 @@ Computer Science student from Mathura, India. I work on web development and DSA,
 ## 🌱 Open source
 I started contributing in December 2026.
 
-👉 [See my merged pull requests](https://github.com/pulls?q=is%3Apr+author%3ARishabh4453+is%3Amerged+is%3Apublic)
+![Merged PRs](https://img.shields.io/github/issues-search?query=author%3ARishabh4453%20is%3Apr%20is%3Amerged%20-user%3ARishabh4453&label=Merged%20pull%20requests&color=brightgreen)
 
 ## 📊 GitHub activity
 <p align="center">
