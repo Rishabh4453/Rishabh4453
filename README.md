@@ -10,9 +10,6 @@ Computer Science student from Mathura, India. I work on web development and DSA,
 ## 🌱 Open source
 I started contributing in December 2026.
 📊 GitHub activity
-<p align="center">
-<img alt="Rishabh's GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Rishabh4453&theme=github-compact&hide_border=true" />
-</p>
 
 <p align="center">
 <img alt="Rishabh's contribution graph" src="https://ghchart.rshah.org/2ea44f/Rishabh4453" />
