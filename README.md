@@ -17,6 +17,7 @@ I started contributing in December 2026.
 <p align="center">
 <img alt="Rishabh's contribution graph" src="https://ghchart.rshah.org/2ea44f/Rishabh4453" />
 </p>
+<p><img alt="Merged pull requests" src="https://img.shields.io/github/issues-search?query=author%3ARishabh4453%20is%3Apr%20is%3Amerged%20-user%3ARishabh4453&label=Merged%20pull%20requests&color=brightgreen" /></p>
 
 🛠️ Tech
 Python · TypeScript · Git · GitHub
